@@ -1,0 +1,1278 @@
+{
+ "currency": "$",
+ "sections": [
+  {
+   "id": 1,
+   "name": "Валики малярные"
+  },
+  {
+   "id": 2,
+   "name": "Наборы валиков"
+  },
+  {
+   "id": 3,
+   "name": "Кисти"
+  },
+  {
+   "id": 4,
+   "name": "Макловицы, ванночки, аксессуары"
+  },
+  {
+   "id": 5,
+   "name": "Профессиональные валики и инструмент"
+  },
+  {
+   "id": 6,
+   "name": "Новинки"
+  }
+ ],
+ "items": [
+  {
+   "id": "c01",
+   "section": 1,
+   "name": "Шпаклевка валик",
+   "art": "135",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "135",
+     "box": 50,
+     "price": 4.0
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "section": 1,
+   "name": "Валик яшил",
+   "art": "152",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "152",
+     "box": 50,
+     "price": 2.1
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "section": 1,
+   "name": "Лак валик кизил",
+   "art": "136",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "136",
+     "box": 50,
+     "price": 2.1
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "section": 1,
+   "name": "Валик розовый",
+   "art": "229",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "229",
+     "box": 50,
+     "price": 2.1
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "section": 1,
+   "name": "Валик ок",
+   "art": "137",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "137",
+     "box": 50,
+     "price": 2.1
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "section": 1,
+   "name": "Валик синий",
+   "art": "230",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "230",
+     "box": 50,
+     "price": 2.1
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "section": 1,
+   "name": "Валик серый",
+   "art": "138",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "138",
+     "box": 50,
+     "price": 2.1
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "section": 1,
+   "name": "Валик кабутар",
+   "art": "139",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "139",
+     "box": 50,
+     "price": 3.0
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "section": 1,
+   "name": "Валик оранжевый",
+   "art": "151",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "151",
+     "box": 50,
+     "price": 2.1
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "section": 1,
+   "name": "Валик куйники",
+   "art": "266",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "266",
+     "box": 50,
+     "price": 3.0
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "section": 1,
+   "name": "Валик 6-10А",
+   "art": "143",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "143",
+     "box": 50,
+     "price": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "section": 1,
+   "name": "Валик сочу кук 5035",
+   "art": "261",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "261",
+     "box": 50,
+     "price": 1.4
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "section": 1,
+   "name": "Валик 8036",
+   "art": "155",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "155",
+     "box": 50,
+     "price": 1.05
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "section": 1,
+   "name": "Валик 086",
+   "art": "249",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "249",
+     "box": 50,
+     "price": 1.4
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "section": 1,
+   "name": "Валик кук",
+   "art": "156",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "156",
+     "box": 50,
+     "price": 1.3
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "section": 1,
+   "name": "Валик 088 сару поласа",
+   "art": "188",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "188",
+     "box": 50,
+     "price": 1.4
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "section": 1,
+   "name": "Валик 085",
+   "art": "231",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "231",
+     "box": 50,
+     "price": 1.3
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "section": 1,
+   "name": "Валик 088 яшил поласа",
+   "art": "189",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "189",
+     "box": 50,
+     "price": 1.4
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "section": 1,
+   "name": "Валик 1268 сару кўк поласа",
+   "art": "190",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "190",
+     "box": 50,
+     "price": 1.4
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "section": 1,
+   "name": "Валик 508",
+   "art": "267",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "267",
+     "box": 120,
+     "price": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "section": 2,
+   "name": "Шпаклевка валик бурче",
+   "art": "144",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "144",
+     "box": 40,
+     "price": 6.5
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "section": 2,
+   "name": "Валик бурче",
+   "art": "145",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "145",
+     "box": 40,
+     "price": 5.0
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "section": 2,
+   "name": "Лак валик набор котта",
+   "art": "146",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "146",
+     "box": 60,
+     "price": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "section": 2,
+   "name": "Лак валик набор кичик",
+   "art": "147",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "147",
+     "box": 100,
+     "price": 1.1
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "section": 2,
+   "name": "Набор валик яшил котта",
+   "art": "153",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "153",
+     "box": 60,
+     "price": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "section": 2,
+   "name": "Набор валик яшил кичик",
+   "art": "191",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "191",
+     "box": 100,
+     "price": 1.1
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "section": 2,
+   "name": "Набор валик серый котта",
+   "art": "154",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "154",
+     "box": 60,
+     "price": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c28",
+   "section": 2,
+   "name": "Набор валик серый кичик",
+   "art": "192",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "192",
+     "box": 100,
+     "price": 1.1
+    }
+   ]
+  },
+  {
+   "id": "c29",
+   "section": 2,
+   "name": "Набор валик оранжевый котта",
+   "art": "246",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "246",
+     "box": 60,
+     "price": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c30",
+   "section": 2,
+   "name": "Набор валик оранжевый кичик",
+   "art": "247",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "247",
+     "box": 100,
+     "price": 1.1
+    }
+   ]
+  },
+  {
+   "id": "c31",
+   "section": 3,
+   "name": "Хитой оқ кисть",
+   "art": "070",
+   "new": false,
+   "variants": [
+    {
+     "label": "1″",
+     "art": "070",
+     "box": 2400,
+     "price": 0.25
+    },
+    {
+     "label": "1,5″",
+     "art": "070",
+     "box": 1400,
+     "price": 0.29
+    },
+    {
+     "label": "2″",
+     "art": "070",
+     "box": 1120,
+     "price": 0.37
+    },
+    {
+     "label": "2,5″",
+     "art": "070",
+     "box": 910,
+     "price": 0.45
+    },
+    {
+     "label": "3″",
+     "art": "070",
+     "box": 660,
+     "price": 0.52
+    },
+    {
+     "label": "4″",
+     "art": "070",
+     "box": 480,
+     "price": 0.62
+    }
+   ]
+  },
+  {
+   "id": "c32",
+   "section": 3,
+   "name": "Отточента четка",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "котта",
+     "art": "161",
+     "box": 20,
+     "price": 0.9
+    },
+    {
+     "label": "кичкина",
+     "art": "162",
+     "box": 30,
+     "price": 0.7
+    }
+   ]
+  },
+  {
+   "id": "c33",
+   "section": 3,
+   "name": "Кисть кўк",
+   "art": "071",
+   "new": false,
+   "variants": [
+    {
+     "label": "2″",
+     "art": "071",
+     "box": 18,
+     "price": 0.55
+    },
+    {
+     "label": "3″",
+     "art": "071",
+     "box": 12,
+     "price": 0.75
+    },
+    {
+     "label": "4″",
+     "art": "071",
+     "box": 10,
+     "price": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c34",
+   "section": 3,
+   "name": "Кисть 490",
+   "art": "149",
+   "new": false,
+   "variants": [
+    {
+     "label": "2″",
+     "art": "149",
+     "box": 25,
+     "price": 0.6
+    },
+    {
+     "label": "3″",
+     "art": "149",
+     "box": 20,
+     "price": 0.8
+    },
+    {
+     "label": "4″",
+     "art": "149",
+     "box": 15,
+     "price": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c35",
+   "section": 3,
+   "name": "Кисть оранжевый",
+   "art": "072",
+   "new": false,
+   "variants": [
+    {
+     "label": "2″",
+     "art": "072",
+     "box": 18,
+     "price": 0.55
+    },
+    {
+     "label": "3″",
+     "art": "072",
+     "box": 12,
+     "price": 0.75
+    },
+    {
+     "label": "4″",
+     "art": "072",
+     "box": 10,
+     "price": 0.95
+    },
+    {
+     "label": "5″",
+     "art": "072",
+     "box": 10,
+     "price": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c36",
+   "section": 3,
+   "name": "Тахта кисть ок яхши",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "котта",
+     "art": "204",
+     "box": 25,
+     "price": 1.4
+    },
+    {
+     "label": "кичкина",
+     "art": "205",
+     "box": 35,
+     "price": 1.1
+    }
+   ]
+  },
+  {
+   "id": "c37",
+   "section": 3,
+   "name": "Кисть серый",
+   "art": "073",
+   "new": false,
+   "variants": [
+    {
+     "label": "2″",
+     "art": "073",
+     "box": 18,
+     "price": 0.55
+    },
+    {
+     "label": "3″",
+     "art": "073",
+     "box": 12,
+     "price": 0.75
+    },
+    {
+     "label": "4″",
+     "art": "073",
+     "box": 10,
+     "price": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c38",
+   "section": 3,
+   "name": "All кисть узун",
+   "art": "160",
+   "new": false,
+   "variants": [
+    {
+     "label": "2″",
+     "art": "160",
+     "box": 25,
+     "price": 1.2
+    },
+    {
+     "label": "2,5″",
+     "art": "160",
+     "box": 18,
+     "price": 1.4
+    },
+    {
+     "label": "3″",
+     "art": "160",
+     "box": 15,
+     "price": 1.6
+    }
+   ]
+  },
+  {
+   "id": "c39",
+   "section": 3,
+   "name": "Турба кисть",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "котта",
+     "art": "165",
+     "box": 18,
+     "price": 1.2
+    },
+    {
+     "label": "кичкина",
+     "art": "166",
+     "box": 30,
+     "price": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c40",
+   "section": 3,
+   "name": "All кисть калта",
+   "art": "164",
+   "new": false,
+   "variants": [
+    {
+     "label": "2″",
+     "art": "164",
+     "box": 25,
+     "price": 1.2
+    },
+    {
+     "label": "2,5″",
+     "art": "164",
+     "box": 18,
+     "price": 1.4
+    },
+    {
+     "label": "3″",
+     "art": "164",
+     "box": 15,
+     "price": 1.6
+    }
+   ]
+  },
+  {
+   "id": "c41",
+   "section": 4,
+   "name": "Макловица кўк",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "котта",
+     "art": "090",
+     "box": 120,
+     "price": 2.0
+    },
+    {
+     "label": "кичкина",
+     "art": "240",
+     "box": 220,
+     "price": 1.7
+    }
+   ]
+  },
+  {
+   "id": "c42",
+   "section": 4,
+   "name": "Макловица тахта",
+   "art": "089",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "089",
+     "box": 200,
+     "price": 2.0
+    }
+   ]
+  },
+  {
+   "id": "c43",
+   "section": 4,
+   "name": "Квадратный кисть",
+   "art": "163",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "163",
+     "box": 40,
+     "price": 1.35
+    }
+   ]
+  },
+  {
+   "id": "c44",
+   "section": 4,
+   "name": "Обой шпатель",
+   "art": "206",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "206",
+     "box": 400,
+     "price": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c45",
+   "section": 4,
+   "name": "Валик чоп 43 см",
+   "art": "148",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "148",
+     "box": 240,
+     "price": 0.7
+    }
+   ]
+  },
+  {
+   "id": "c46",
+   "section": 4,
+   "name": "Валик чоп",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "1,2 м",
+     "art": "203",
+     "box": 80,
+     "price": 4.0
+    },
+    {
+     "label": "2,0 м",
+     "art": "338",
+     "box": 80,
+     "price": 5.5
+    },
+    {
+     "label": "2,5 м",
+     "art": "203",
+     "box": 60,
+     "price": 5.8
+    }
+   ]
+  },
+  {
+   "id": "c47",
+   "section": 4,
+   "name": "Целлофан 4×5",
+   "art": "167",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "167",
+     "box": 200,
+     "price": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c48",
+   "section": 4,
+   "name": "2+1 ванночка + валик",
+   "art": "168",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "168",
+     "box": 8,
+     "price": 4.8
+    }
+   ]
+  },
+  {
+   "id": "c49",
+   "section": 4,
+   "name": "Ванночка котта 55 см",
+   "art": "169",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "169",
+     "box": 15,
+     "price": 8.0
+    }
+   ]
+  },
+  {
+   "id": "c50",
+   "section": 4,
+   "name": "Ванночка",
+   "art": "194",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "194",
+     "box": 50,
+     "price": 1.4
+    }
+   ]
+  },
+  {
+   "id": "c51",
+   "section": 5,
+   "name": "Шпаклевка валик 30 см · 50 см",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "30 см",
+     "art": "201",
+     "box": 50,
+     "price": 9.0
+    },
+    {
+     "label": "50 см",
+     "art": "202",
+     "box": 50,
+     "price": 11.0
+    }
+   ]
+  },
+  {
+   "id": "c52",
+   "section": 5,
+   "name": "Скребок",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "30 см",
+     "art": "137",
+     "box": 10,
+     "price": 1.8
+    },
+    {
+     "label": "60 см",
+     "art": "138",
+     "box": 10,
+     "price": 2.1
+    },
+    {
+     "label": "100 см",
+     "art": "139",
+     "box": 10,
+     "price": 2.85
+    }
+   ]
+  },
+  {
+   "id": "c53",
+   "section": 5,
+   "name": "Валик 50 см",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "лак",
+     "art": "140",
+     "box": 50,
+     "price": 7.5
+    },
+    {
+     "label": "яшил",
+     "art": "141",
+     "box": 50,
+     "price": 7.5
+    },
+    {
+     "label": "серый",
+     "art": "142",
+     "box": 50,
+     "price": 7.5
+    }
+   ]
+  },
+  {
+   "id": "c54",
+   "section": 5,
+   "name": "Валик 30 см",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "лак",
+     "art": "195",
+     "box": 50,
+     "price": 6.5
+    },
+    {
+     "label": "яшил",
+     "art": "196",
+     "box": 50,
+     "price": 6.5
+    },
+    {
+     "label": "серый",
+     "art": "197",
+     "box": 50,
+     "price": 6.5
+    }
+   ]
+  },
+  {
+   "id": "c55",
+   "section": 5,
+   "name": "Шуба 50 см",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "лак",
+     "art": "170",
+     "box": 50,
+     "price": 3.0
+    },
+    {
+     "label": "яшил",
+     "art": "171",
+     "box": 50,
+     "price": 3.0
+    },
+    {
+     "label": "серый",
+     "art": "172",
+     "box": 50,
+     "price": 3.0
+    }
+   ]
+  },
+  {
+   "id": "c56",
+   "section": 5,
+   "name": "Шуба 30 см",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "лак",
+     "art": "198",
+     "box": 50,
+     "price": 2.0
+    },
+    {
+     "label": "яшил",
+     "art": "199",
+     "box": 50,
+     "price": 2.0
+    },
+    {
+     "label": "серый",
+     "art": "200",
+     "box": 50,
+     "price": 2.0
+    }
+   ]
+  },
+  {
+   "id": "c57",
+   "section": 5,
+   "name": "Налевной валик 28 мм",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "50 см",
+     "art": "233",
+     "box": 16,
+     "price": 10.0
+    },
+    {
+     "label": "30 см",
+     "art": "234",
+     "box": 50,
+     "price": 8.0
+    }
+   ]
+  },
+  {
+   "id": "c58",
+   "section": 5,
+   "name": "Налевной валик 14 мм",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "50 см",
+     "art": "235",
+     "box": 32,
+     "price": 8.0
+    },
+    {
+     "label": "30 см",
+     "art": "236",
+     "box": 50,
+     "price": 7.0
+    }
+   ]
+  },
+  {
+   "id": "c59",
+   "section": 5,
+   "name": "Ручка 50 см · 30 см",
+   "art": "248",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "248",
+     "box": 20,
+     "price": 4.5
+    }
+   ]
+  },
+  {
+   "id": "c60",
+   "section": 5,
+   "name": "Целлофан со скотчем",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "055",
+     "art": "241",
+     "box": 100,
+     "price": 0.8
+    },
+    {
+     "label": "110",
+     "art": "242",
+     "box": 100,
+     "price": 1.2
+    },
+    {
+     "label": "150",
+     "art": "243",
+     "box": 50,
+     "price": 1.35
+    },
+    {
+     "label": "180",
+     "art": "243",
+     "box": 50,
+     "price": 1.5
+    },
+    {
+     "label": "270",
+     "art": "244",
+     "box": 50,
+     "price": 2.2
+    },
+    {
+     "label": "350",
+     "art": "245",
+     "box": 40,
+     "price": 2.6
+    }
+   ]
+  },
+  {
+   "id": "c61",
+   "section": 6,
+   "name": "Лак валик кизил идиш",
+   "art": "159",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "159",
+     "box": 50,
+     "price": 1.8
+    }
+   ]
+  },
+  {
+   "id": "c62",
+   "section": 6,
+   "name": "Валик поласа кук идиш",
+   "art": "265",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "265",
+     "box": 50,
+     "price": 2.0
+    }
+   ]
+  },
+  {
+   "id": "c63",
+   "section": 6,
+   "name": "Шкурка профессиональный набор",
+   "art": "258",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "258",
+     "box": 40,
+     "price": 14.0
+    }
+   ]
+  },
+  {
+   "id": "c64",
+   "section": 6,
+   "name": "Чистка валиков зубчатый",
+   "art": "267",
+   "new": false,
+   "variants": [
+    {
+     "label": "",
+     "art": "267",
+     "box": 12,
+     "price": 0.35
+    }
+   ]
+  },
+  {
+   "id": "c65",
+   "section": 6,
+   "name": "Французский шпатель",
+   "art": null,
+   "new": false,
+   "variants": [
+    {
+     "label": "25 см",
+     "art": "332",
+     "box": 30,
+     "price": 5.0
+    },
+    {
+     "label": "35 см",
+     "art": "333",
+     "box": 30,
+     "price": 6.0
+    },
+    {
+     "label": "45 см",
+     "art": "334",
+     "box": 30,
+     "price": 7.5
+    }
+   ]
+  },
+  {
+   "id": "c66",
+   "section": 6,
+   "name": "Yuda New",
+   "art": null,
+   "new": true,
+   "variants": []
+  }
+ ]
+}
